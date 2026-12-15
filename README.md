@@ -17,7 +17,8 @@
 9. [认证方式：HTTPS Token 与 SSH](#9-认证方式https-token-与-ssh)
 10. [GitHub Actions 入门](#10-github-actions-入门)
 11. [常见问题与排错](#11-常见问题与排错)
-12. [学习建议](#12-学习建议)
+12. [精选高评分教程与资源](#12-精选高评分教程与资源)
+13. [学习建议](#13-学习建议)
 
 ---
 
@@ -138,6 +139,19 @@ chore: 构建/依赖/杂项
 
 例如：`feat: 支持手机号登录`。
 
+### .gitignore
+
+把依赖目录、构建产物、密钥和本地配置排除在版本控制之外：
+
+```gitignore
+node_modules/
+dist/
+.env
+.DS_Store
+```
+
+创建 `.gitignore` 后再提交；已跟踪的文件需先 `git rm --cached <文件>` 才能被忽略。
+
 ## 5. 分支与合并
 
 分支让你在不影响主线的条件下开发新功能。
@@ -157,6 +171,12 @@ git branch -d feature/login   # 删除已合并的本地分支
 2. 在分支上提交
 3. 推送分支：`git push -u origin feature/login`
 4. 在 GitHub 上开 Pull Request 合并
+
+### GitHub Flow 与 rebase
+
+- **GitHub Flow**：`main` 始终可发布 → 拉功能分支 → 小步提交 → 开 PR → 审查与 CI 通过 → 合并 → 删除分支
+- 同步主分支推荐 `git fetch origin && git rebase origin/main`（或 `git pull --rebase`），保持线性历史
+- 不要对已经推送到共享分支的提交执行 rebase，因为它会改写历史；如必须推送需使用 `git push --force-with-lease`
 
 ### 解决冲突
 
@@ -330,7 +350,33 @@ git restore .
 git clean -fd    # 同时删除未跟踪文件（谨慎）
 ```
 
-## 12. 学习建议
+## 12. 精选高评分教程与资源
+
+以下是根据官方推荐、社区口碑、平台评分与 GitHub Star 数综合筛选出的优质教程，更完整的对比与数据来源见 [RESOURCES.md](./RESOURCES.md)。
+
+### 免费首选
+
+| 教程 | 形式 | 亮点 |
+| --- | --- | --- |
+| [GitHub Docs: Get started](https://docs.github.com/get-started) | 官方文档 | 仓库、提交、PR、Issue 全覆盖，持续更新 |
+| [GitHub Skills](https://skills.github.com) | 交互练习 | 官方互动课程，边做边学 |
+| [Pro Git（中文版）](https://git-scm.com/book/zh/v2) | 开源电子书 | Git 权威入门到内部原理 |
+| [Learn Git Branching](https://learngitbranching.js.org/?locale=zh_CN) | 可视化闯关 | 34k+ Star，理解分支与 rebase 最快 |
+| [git-recipes](https://github.com/zhongyi-tong/git-recipes) | 中文教程 | 14.7k+ Star，体系完整、质量高 |
+| [廖雪峰 Git 教程](https://liaoxuefeng.com/books/git/) | 中文图文 | 浅显易懂，适合零基础 |
+| [猴子都能懂的 Git 入门](https://backlog.com/git-tutorial/cn/) | 中文图文 | 图解友好，入门篇约 1 小时 |
+| [Learn Git in 30 days](https://github.com/doggy8088/Learn-Git-in-30-days) | 繁体中文 | 4.5k+ Star，30 天系统学习 |
+
+### 高评分课程
+
+| 课程 | 平台 | 评分 | 说明 |
+| --- | --- | --- | --- |
+| The Git & GitHub Bootcamp | Udemy | 4.7–4.8（4.3 万+ 评价） | 系统全面，含 GUI 与 AI 工具 |
+| Introduction to Git and GitHub | Coursera（Google） | 4.8（8k+ 评价） | 结构清晰，可申请助学金免费旁听 |
+| Git Complete | Udemy | 4.5（3.5 万+ 评价） | 命令细节深入，适合当参考 |
+| Git & GitHub for Beginners | Udemy | 4.6 | 从首次提交到 PR 的实操 |
+
+## 13. 学习建议
 
 1. 先熟练 `status / add / commit / push / pull`
 2. 再掌握分支与 PR，理解协作流程
