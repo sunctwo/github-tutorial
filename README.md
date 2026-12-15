@@ -352,7 +352,7 @@ git clean -fd    # 同时删除未跟踪文件（谨慎）
 
 ## 12. 精选高评分教程与资源
 
-以下是根据官方推荐、社区口碑、平台评分与 GitHub Star 数综合筛选出的优质教程，更完整的对比与数据来源见 [RESOURCES.md](./RESOURCES.md)，优质教程仓库收录见 [REPOS.md](./REPOS.md)，小团队快速落地实战见 [PRACTICAL.md](./PRACTICAL.md)，中型团队工程化实战见 [PRACTICAL_MEDIUM.md](./PRACTICAL_MEDIUM.md)。
+以下是根据官方推荐、社区口碑、平台评分与 GitHub Star 数综合筛选出的优质教程，更完整的对比与数据来源见 [RESOURCES.md](./RESOURCES.md)，优质教程仓库收录见 [REPOS.md](./REPOS.md)，小团队快速落地实战见 [PRACTICAL.md](./PRACTICAL.md)，中型团队工程化实战见 [PRACTICAL_MEDIUM.md](./PRACTICAL_MEDIUM.md)，大厂公开研发规范调研见 [BIGTECH_GUIDELINES.md](./BIGTECH_GUIDELINES.md)。
 
 ### 免费首选
 
