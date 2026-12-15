@@ -4,7 +4,7 @@
 >
 > 选择原则：**官方/开源优先**，其次看**平台评分与评价数量**、**GitHub Star 数**、**是否持续更新**。
 >
-> 开源教程仓库的逐项介绍见 [REPOS.md](./REPOS.md)，小团队快速实战方案见 [PRACTICAL.md](./PRACTICAL.md)。
+> 开源教程仓库的逐项介绍见 [REPOS.md](./REPOS.md)，小团队快速实战方案见 [PRACTICAL.md](./PRACTICAL.md)，中型团队工程化实战见 [PRACTICAL_MEDIUM.md](./PRACTICAL_MEDIUM.md)。
 
 ## 一、免费优质教程（首选）
 

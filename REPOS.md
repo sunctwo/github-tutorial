@@ -4,7 +4,7 @@
 >
 > 收录标准：内容质量高、社区口碑好（Star 数或平台评价领先）、适合中文学习者。
 >
-> 面向小公司/小团队的实战落地清单与可复制配置见 [PRACTICAL.md](./PRACTICAL.md)。
+> 面向小公司/小团队的实战落地清单与可复制配置见 [PRACTICAL.md](./PRACTICAL.md)，中型团队工程化实战见 [PRACTICAL_MEDIUM.md](./PRACTICAL_MEDIUM.md)。
 
 ## 速览
 
